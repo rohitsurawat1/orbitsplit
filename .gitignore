@@ -1,0 +1,27 @@
+# Rust
+target
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+packages/*/out/
+
+# Stellar CLI local config (may contain secret keys)
+.soroban
+.stellar
+
+# Secrets — never commit
+.env
+.env.*
+*.secret
+*secret*
+identity/
+
+# Logs / editors
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
